@@ -16,4 +16,8 @@
 
 ## Writing Unit Test Code
  
+### Struct
 
+### Stub
+
+### (third type here)
