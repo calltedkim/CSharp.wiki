@@ -12,7 +12,14 @@
 
 ### Crash dump file
 
-### step into, step out
+### step into, step out, step over
+
+(how to walk through thousands line of code)
+
+### Using callstack
+
+(tracing through the stack of functions)
+
 
 
 
