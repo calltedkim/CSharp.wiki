@@ -1,8 +1,19 @@
 # Training Manual For QA Testing Team
 
-## Reading C# Code
+## Understand C# programming language
 
-## Understand C# core knowledge
+### Object Oriented
 
-## Test C# Unit Code
+### Inheritance & Polymorphism
+
+### Getter and Setter
+
+## Debugging
+
+### Crash dump file
+
+### step by step test
+
+## Writing Unit Test Code
+ 
 
